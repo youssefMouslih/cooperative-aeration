@@ -1,0 +1,12 @@
+# Regime R7 — price consensus (Algorithm 1)
+name: r7
+mechanism: price
+coordinator: owner            # elected, lowest live identifier
+feasibility: weighted_guard   # Eq. (15)
+lease: true
+topic_prefix: farm/1
+seed: 1
+notes: >
+  Projected dual ascent with a diminishing step rho_k = rho0/(k+1).
+  The guard is applied by the owner to the whole profile; the agent
+  actuates min(grant, p_max) until the lease expires.

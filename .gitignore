@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+data/synthetic/*.csv
+data/synthetic/*.json
+results/raw/*.log
+results/processed/*.csv
+results/figures/*.pdf
+
+# Local full literature files (audit blind)
+lit_search/private/

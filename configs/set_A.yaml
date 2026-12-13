@@ -1,0 +1,50 @@
+# Set A — nominal parameters
+
+# A design choice frozen after calibration against open-loop trajectories.
+# Every value is inside the range of Table XVII of the article. Where a value
+# has no source in the verified corpus it is marked VERIFY and must be
+# calibrated before any field claim.
+
+farm:
+  n_ponds: 8
+  p_gen_kw: 1.2            # tight night budget; total capacity 16 kW
+  horizon_h: 8.0
+  dt_h: 0.0833333333       # 5 min
+  ttl_min: 3.0
+  decision_min: 5.0
+
+pond:
+  V_m3: 1000.0
+  A_m2: 500.0
+  p_max_kw: 2.0
+  p0_kw: 1.0
+  k_per_h: 0.05            # reaeration
+  eta_g_per_kwh: 2000.0    # oxygen transfer (roy2021)
+  rho_mg_l_h: 0.3          # respiration (colt2006, timmons2013)
+  C_sat_mg_l: 8.5
+  do_min_mg_l: 5.0
+  floor_kw: 0.1
+
+economics:
+  c_per_kwh: 0.35
+  kappa: 5.0               # currency per (mg/L)^2, VERIFY by calibration
+  eps: 0.001               # regularisation, bound (eps/2) sum (p_max)^2
+
+protocol:
+  rho0: 0.05
+  k_max: 30
+  eps_p: 0.001
+  eps_lambda: 0.0001
+  loss_max: 0.10
+  delta_kw: 0.10
+
+training:
+  nights_total: 2000
+  split: [0.70, 0.15, 0.15]
+  seeds_analytic: 30
+  seeds_learned: 10
+  batch: 64
+  lr: 0.001
+  hidden: 64
+  layers: 2
+  dropout: 0.1

@@ -1,0 +1,15 @@
+# Regime R6 — contract net, variant V1 (iterative)
+name: r6
+mechanism: cnp
+variant: v1
+coordinator: owner
+feasibility: weighted_guard
+lease: true
+delta_kw: 0.10
+deadline_s: 2.0
+ack_timeout_s: 1.0
+seed: 1
+notes: >
+  One increment per round, award by highest marginal utility, ties broken by
+  lowest identifier. Truthful bidding is an assumption of V1 and is tested by
+  a separate strategic-bidding condition.

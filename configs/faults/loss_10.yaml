@@ -1,0 +1,10 @@
+# Fault injection — message loss
+loss:
+  rate: 0.10            # fraction of messages dropped
+  applies_to: [request, price, cmd, ack, cfp, bid, award]
+  rng: independent      # set to 'burst' for correlated loss
+  seed: 11
+notes: >
+  Loss is applied at the broker, not in the agent, so that the protocol is
+  exercised over the same path as a field link. Courier-level counters are
+  written to the manifest.

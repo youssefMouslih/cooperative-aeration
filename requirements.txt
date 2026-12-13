@@ -1,0 +1,9 @@
+# Core (the model, the guard, the lease, the protocols) is dependency free.
+pytest>=8.0
+
+# Campaign harness (optional)
+numpy>=1.26
+pandas>=2.0
+paho-mqtt>=2.0
+matplotlib>=3.8
+# torch>=2.2      # forecaster (E6), install separately for the platform
