@@ -111,5 +111,5 @@ Version 0.1.0: model, guard, lease, consensus, CNP and tests. The campaign
 harness and the forecaster are work in progress and are marked as such in the
 code.
 
-Repository: <https://github.com/youssefMouslih/cooperative-aerations> No claim in the article depends on this repository being complete; the
+Repository: <https://github.com/youssefMouslih/cooperative-aeration> No claim in the article depends on this repository being complete; the
 repository is what makes the claim checkable once the campaign is run.
