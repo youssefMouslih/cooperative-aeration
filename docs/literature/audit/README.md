@@ -10,7 +10,7 @@ corresponding author releases it only after all three parts are returned.
 | # | Step | Done |
 |---|---|---|
 | 1 | Take your part in author-line order: part 1 = Zakaria Jounir, part 2 = Salaheddine Naji, part 3 = Youssef Mouslih. | ☐ |
-| 2 | Open **only** your `audit_blind_partN.csv`. Do not open `screening_sheet.csv`, `audit_key.csv`, `charting_sheet.csv`, or the repository history, until your part is returned. | ☐ |
+| 2 | Open **only** your `audit_blind_partN.csv`. Do not open `screening_sheet.csv`, `audit_key.csv` or `charting_sheet.csv` until your part is returned. | ☐ |
 | 3 | For each of the 78/78/79 rows, open `doi_or_url` and read the abstract, then write `keep` or `reject` in `reviewer_decision`. | ☐ |
 | 4 | When rejecting, write one code in `reviewer_reason`: `OUT`, `NDL`, `NPUB` or `X4`; write `no abstract` if the abstract could not be opened. Leave it empty for `keep`. | ☐ |
 | 5 | Do not edit other columns, reorder rows or delete rows. Leave a row blank if you cannot judge it. | ☐ |
@@ -29,5 +29,5 @@ the confusion matrix; `--selftest` runs without the key.
 
 The public `screening_sheet.csv` replaces the decision and reason cells of the
 235 sampled rows with `WITHHELD_UNTIL_AUDIT`, so the parts can be screened
-blind. Older commits of this repository still contain the unmasked sheet; do
-not browse the history before returning your part.
+blind. The published history is a single commit and contains only this masked
+sheet; the full sheet is committed after the audit.
